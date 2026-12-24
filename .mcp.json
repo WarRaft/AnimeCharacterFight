@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wc3": {
+      "command": "${HOME}/.wc3/bin/wc3",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

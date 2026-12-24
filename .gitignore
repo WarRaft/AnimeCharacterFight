@@ -1,0 +1,6 @@
+.DS_Store
+build/
+.wc3/
+wc3.local.bni
+.backup/
+.generated/
