@@ -16,11 +16,13 @@ root=root
 
 // The code (JASS, vJASS, Zinc, cJass, Lua, AngelScript): folders and masks.
 [code]
-// sources=src
+// src/war3map.as is the entry; what it includes goes in the map with it.
+sources=src
 
 // A build: the map made of the roots and the code (WC3: Build Map).
 // Another [build] with a name= is another build: debug, release ...
-// script=as: the map's own war3map.as is its script, kept with what it includes.
+// script=as: one script of src/war3map.as and what the build makes of the map
+// (gg_unit_ ... seen in it); its config and main run after the made ones.
 [build]
 script=as
 out=build/map.w3x
