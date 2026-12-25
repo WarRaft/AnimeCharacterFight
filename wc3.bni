@@ -7,8 +7,6 @@
 // UjAPI ...). Its files are under the map's: the map can replace any.
 [project]
 game="/Volumes/TrascendSSD/Warcraft III (Vanilla)/Warcraft III 1.26a Full (EN)"
-// UjAPI over it: UjAPI.mpq (its common.j: framehandle, war3image, handlelist ...).
-game=../UjAPI/UjAPIFiles
 
 // The map: its roots, the first lowest; a root is a folder of the map's
 // files (best: in version control) or a map. A file in a later root
@@ -20,15 +18,9 @@ root=root
 [code]
 // sources=src
 
-// AngelScript's natives (Jass::): UjAPI's common.j alone; the default adds
-// common.ai, 13 false warnings of its arrays.
-[as]
-natives=Scripts\\common.j
-
 // A build: the map made of the roots and the code (WC3: Build Map).
 // Another [build] with a name= is another build: debug, release ...
-// Don't use WC3: Build Map / project_build here yet: they drop the map's own
-// .as files (README). Build with tools/build.py.
+// script=as: the map's own war3map.as is its script, kept with what it includes.
 [build]
 script=as
 out=build/map.w3x
